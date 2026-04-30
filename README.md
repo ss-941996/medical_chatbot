@@ -5,7 +5,7 @@ Open-source chatbot that answers medical questions by retrieving and synthesizin
 ## Features
 - Retrieves relevant medical papers from PubMed
 - Generates answers using local LLM (Ollama + Mistral)
-- Fast vector search with ChromaDB
+- Fast vector search with faiss
 - Interactive terminal interface
 - Works completely offline after setup
 
